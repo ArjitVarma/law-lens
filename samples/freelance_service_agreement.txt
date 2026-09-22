@@ -1,0 +1,27 @@
+SERVICE AGREEMENT
+
+This Service Agreement is entered into on 1st December 2026 between PixelCraft Studio, a proprietorship firm having its office at MP Nagar Zone 2, Bhopal (hereinafter referred to as the "Client") and Mr. Rohan Das, an independent web developer residing at Kolar Road, Bhopal (hereinafter referred to as the "Service Provider").
+
+Section 1. SCOPE OF SERVICES
+The Service Provider shall design and develop a responsive e-commerce website for the Client as described in the Statement of Work. Additional features requested by the Client shall be delivered at no additional cost.
+
+Section 2. TERM
+This Agreement shall be effective from 1st December 2026 and shall remain in force until 31st May 2027, unless terminated earlier.
+
+Section 3. FEES AND PAYMENT
+The Client shall pay the Service Provider a total fee of Rs. 1,20,000/- in three equal instalments of Rs. 40,000 each. Each invoice shall be paid within 45 days of receipt. The Client may withhold any payment if, in its sole discretion, the work is not satisfactory.
+
+Section 4. DELAY PENALTY
+If any milestone is delayed, the Service Provider shall pay a penalty of 5% of the total fee per week of delay.
+
+Section 5. INTELLECTUAL PROPERTY
+All code, designs and materials created by the Service Provider, including pre-existing tools and libraries owned by the Service Provider, shall become the exclusive property of the Client.
+
+Section 6. TERMINATION
+The Client may terminate this Agreement at any time without notice and without paying for work in progress. The Service Provider may terminate by giving sixty (60) days' written notice.
+
+Section 7. CONFIDENTIALITY
+Both parties shall keep confidential information of the other party secret for a period of three (3) years after termination.
+
+Section 8. GOVERNING LAW
+This Agreement shall be governed by the laws of India. Disputes shall be resolved by arbitration in Bhopal.
