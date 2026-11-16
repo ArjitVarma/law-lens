@@ -1,0 +1,33 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#2F6B52"
+backgroundColor = "#F3F6F4"
+secondaryBackgroundColor = "#E4EBE6"
+textColor = "#1F2A37"
+
+[theme.light.sidebar]
+backgroundColor = "#E9EFEB"
+
+[theme.dark]
+primaryColor = "#6CC49A"
+backgroundColor = "#131B19"
+secondaryBackgroundColor = "#22302B"
+textColor = "#E4EBE7"
+
+[theme.dark.sidebar]
+backgroundColor = "#172120"
